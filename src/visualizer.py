@@ -4,7 +4,7 @@ from vfg_plan import (
     LogisticsVfgPlan,
     GridVfgPlan,
     FreecellVfgPlan,
-    SokobonVfgPlan,
+    SokobanVfgPlan,
     HanoiVfgPlan
 )
 import zipfile, os, re, json
@@ -236,11 +236,11 @@ class FreecellVisualizer(Visualizer):
         match = re.search(pattern, os.path.basename(self.vfg_plan.plan.plan_name))
         return match.group() if match else super().get_plan_name()
 
-class SokobonVisualizer(Visualizer):
-    def __init__(self, sokobon_plan: SokobonVfgPlan, format: str, result_folder: str, animation_profile_text: str, figsize=8, dpi=32):
+class SokobanVisualizer(Visualizer):
+    def __init__(self, sokoban_plan: SokobanVfgPlan, format: str, result_folder: str, animation_profile_text: str, figsize=8, dpi=32):
         self.figsize = figsize
         self.dpi = dpi
-        super().__init__(sokobon_plan, format, result_folder, animation_profile_text, {})
+        super().__init__(sokoban_plan, format, result_folder, animation_profile_text, {})
 
     def adjust_animation_profile(self):
         figure_params = {

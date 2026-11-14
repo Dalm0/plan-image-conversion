@@ -9,14 +9,15 @@ from src.vfg_plan import (
     LogisticsVfgPlan,
     GridVfgPlan,
     FreecellVfgPlan,
-    SokobonVfgPlan
+    SokobanVfgPlan,
+    HanoiVfgPlan
 )
 from src.visualizer import (
     BlocksWorldVisualizer,
     LogisticsVisualizer,
     GridVisualizer,
     FreecellVisualizer,
-    SokobonVisualizer,
+    SokobanVisualizer,
     HanoiVisualizer
 )
 from src.logger import setup_logging
@@ -47,9 +48,9 @@ DOMAIN_REGISTRY = {
         'vfg_plan': FreecellVfgPlan,
         'problem_name_parser': parse_xml_plan_name
     },
-    'sokobon': {
-        'visualizer': SokobonVisualizer,
-        'vfg_plan': SokobonVfgPlan,
+    'sokoban': {
+        'visualizer': SokobanVisualizer,
+        'vfg_plan': SokobanVfgPlan,
         'problem_name_parser': parse_xml_plan_name
     },
     'hanoi': {
